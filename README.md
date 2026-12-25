@@ -1,32 +1,48 @@
-# cafe-finder-app
-Cozy Cafe Finder is your digital companion for discovering the loveliest local cafés. Whether you’re in search of a strong flat white, a sweet pastry with your tea, or just a quiet corner to study, this app brings the charm of British café culture straight to your fingertips. With a clean and comforting design inspired by warm coffee tones,the app makes finding your perfect cuppa both simple and stylish.
+# Cozy Cafe Finder
 
-It lets you:
+A web app for finding cafés near you, with a map, filters and voice search.
 
-Explore nearby cafés on an interactive map ☕🗺️
+![JavaScript](https://img.shields.io/badge/JavaScript-plain-f7df1e) ![Google Maps](https://img.shields.io/badge/Google%20Maps-Places%20API-4285f4) ![License](https://img.shields.io/badge/license-MIT-green)
 
-Filter by rating, distance, or whether they’re open now ⭐
+## Features
 
-Save your favourites for future visits 💖
+- Cafés around your location on an interactive map
+- Search by name, by typing or by voice
+- Filter by minimum rating, distance (1 to 10 km) and open now
+- Sort by distance, rating or name
+- Save favourites, which stay in your browser
+- Light and dark themes
 
-Switch between light and dark themes for a cosy or sleek look 🌙
+## Run it locally
 
-Even use voice search to find a spot without typing 🎤
-# ☕ Cozy Cafe Finder
+You need a Google Maps API key with the **Maps JavaScript API** and **Places API** enabled.
 
-Cozy Cafe Finder is a web app that helps you discover nearby cafés with style and ease.  
-Built with **Google Maps JavaScript API**, **Places API**, and **Firebase**, it’s designed with a warm, UK-inspired aesthetic for those who appreciate a good cuppa.  
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/HeliGitGenius/cafe-finder-app.git
+   cd cafe-finder-app
+   ```
+2. In `index.html`, find the line that loads `maps.googleapis.com` and put your own key after `key=`.
+3. Start a local server and open http://localhost:5500:
+   ```bash
+   python -m http.server 5500
+   ```
+4. Allow location access when the browser asks.
 
----
+Restrict your key to your own website in the Google Cloud console, and don't commit it.
 
-## ✨ Features
-- 🌍 **Interactive Map** – See cafés around you in real time.
-- 🔎 **Smart Search & Filters** – Search by name, filter by rating, distance, or opening hours.
-- 🎤 **Voice Search** – Find your favourite café hands-free.
-- 💖 **Favourites** – Save cafés you love for quick access later.
-- 🌓 **Light/Dark Mode** – Choose a cosy light theme or a sleek dark one.
-- 📏 **Custom Radius** – Control how far you want to search.
+## Files
 
----
+| File | What it does |
+|---|---|
+| `index.html` | Page layout and Google Maps loader |
+| `script.js` | Map, search, filters, favourites and voice search |
+| `styles.css` | Layout and themes |
 
+## Built with
 
+HTML, CSS, JavaScript, Google Maps JavaScript API, Places API and the Web Speech API.
+
+## License
+
+[MIT](LICENSE)
